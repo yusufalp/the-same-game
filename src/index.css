@@ -3,77 +3,76 @@
 
 @theme {
   /* === BACKGROUNDS & SURFACES === */
-  --color-bg: #ffffff; /* Main page background */
-  --color-surface: #f8fafc; /* Cards, modals, sidebars */
-  --color-surface-hover: #f1f5f9; /* Hover state for cards/list items */
+  --color-bg: #fbf8f3;
+  --color-surface: #f3eee6;
+  --color-surface-hover: #eae3d8;
 
   /* === TEXT === */
-  --color-text: #0f172a; /* Main headings & body copy */
-  --color-text-muted: #64748b; /* Subtitles, timestamps, placeholders */
-  --color-text-inverted: #ffffff; /* Text on dark/colored buttons */
+  --color-text: #1f1b16; /* 16.2:1 on bg */
+  --color-text-muted: #6b6358; /* 5.1:1 on surface */
+  --color-text-inverted: #ffffff; /* 5.9:1 on primary */
 
   /* === BORDERS & DIVIDERS === */
-  --color-border: #e2e8f0; /* Card borders, horizontal dividers */
-  --color-input-border: #cbd5e1; /* Form input resting border */
-  --color-ring: #3b82f6; /* Focus outline ring */
+  --color-border: #e2dacd;
+  --color-input-border: #8f8575; /* 3.4:1 on bg (WCAG non-text) */
+  --color-ring: #0e7c8f; /* 4.6:1 on bg */
 
   /* === PRIMARY BRAND / BUTTONS === */
-  --color-primary: #2563eb; /* Primary button background */
-  --color-primary-hover: #1d4ed8; /* Primary button hover */
-  --color-secondary: #e2e8f0; /* Secondary/cancel button background */
-  --color-secondary-hover: #cbd5e1; /* Secondary button hover */
+  --color-primary: #0b6e7f;
+  --color-primary-hover: #09596a;
+  --color-secondary: #e7e0d4;
+  --color-secondary-hover: #d9d0c0;
 
   /* === STATUS & ALERTS === */
-  --color-success: #16a34a; /* Green text/icons */
-  --color-success-bg: #dcfce7; /* Soft green alert background */
-  --color-warning: #d97706; /* Amber text/icons */
-  --color-warning-bg: #fef3c7; /* Soft amber alert background */
-  --color-danger: #dc2626; /* Red error text / delete button */
-  --color-danger-bg: #fee2e2; /* Soft red alert background */
-  --color-info: #0284c7;
-  --color-info-bg: #e0f2fe;
-  --color-warning-strong: #b45309;
-  --color-success-strong: #15803d;
-  --color-danger-strong: #b91c1c;
-  --color-focus-offset: #ffffff;
+  --color-success: #2f7d4f;
+  --color-success-bg: #ddefe2;
+  --color-success-strong: #1f6a3f; /* 5.5:1 on success-bg */
+  --color-warning: #a15c07;
+  --color-warning-bg: #f8e7c4;
+  --color-warning-strong: #7a4505; /* 6.4:1 on warning-bg */
+  --color-danger: #c23b2e;
+  --color-danger-bg: #f9ddd8;
+  --color-danger-strong: #9a2a20; /* 6.0:1 on danger-bg */
+  --color-info: #4455c7; /* violet-leaning so it isn't confused with primary */
+  --color-info-bg: #e1e5fa;
+  --color-focus-offset: #fbf8f3;
 }
 
-/* === DARK MODE OVERRIDES === */
 .dark {
-  /* Backgrounds & Surfaces */
-  --color-bg: #373737; /* Deep neutral dark */
-  --color-surface: #18181b; /* Slightly elevated card surface */
-  --color-surface-hover: #27272a; /* Hover state */
+  /* Backgrounds & Surfaces (bg is darkest, surfaces step up) */
+  --color-bg: #141311;
+  --color-surface: #1d1b18;
+  --color-surface-hover: #272420;
 
   /* Text */
-  --color-text: #f8fafc; /* Crisp off-white */
-  --color-text-muted: #a1a1aa; /* Soft gray for secondary info */
-  --color-text-inverted: #ffffff; /* Keeps button text white */
+  --color-text: #f2eee6; /* 16:1 on bg */
+  --color-text-muted: #a39b8e; /* 6.3:1 on surface */
+  --color-text-inverted: #0a1f24; /* dark text on the bright primary: 7.2:1 */
 
   /* Borders & Dividers */
-  --color-border: #27272a; /* Subtle dark border */
-  --color-input-border: #3f3f46; /* Slightly brighter input border */
-  --color-ring: #60a5fa; /* Lighter blue focus ring */
+  --color-border: #2e2a25;
+  --color-input-border: #6a6358; /* 3.1:1 on bg */
+  --color-ring: #4fc3d6; /* 8.9:1 on bg */
 
   /* Primary Brand / Buttons */
-  --color-primary: #3b82f6; /* Slightly brighter blue for dark mode contrast */
-  --color-primary-hover: #60a5fa;
-  --color-secondary: #27272a;
-  --color-secondary-hover: #3f3f46;
+  --color-primary: #3db8cc;
+  --color-primary-hover: #6fcfdf;
+  --color-secondary: #272420;
+  --color-secondary-hover: #3a352e;
 
-  /* Status & Alerts (Dark-tinted backgrounds) */
-  --color-success: #4ade80;
-  --color-success-bg: #052e16;
-  --color-warning: #fbbf24;
-  --color-warning-bg: #451a03;
-  --color-danger: #f87171;
-  --color-danger-bg: #450a0a;
-  --color-info: #38bdf8;
-  --color-info-bg: #082f49;
-  --color-warning-strong: #fbbf24;
-  --color-success-strong: #4ade80;
-  --color-danger-strong: #fca5a5;
-  --color-focus-offset: #09090b;
+  /* Status & Alerts */
+  --color-success: #6fd39a;
+  --color-success-bg: #10261a;
+  --color-success-strong: #6fd39a;
+  --color-warning: #f0b957;
+  --color-warning-bg: #2b1d07;
+  --color-warning-strong: #f0b957;
+  --color-danger: #ff8a7a;
+  --color-danger-bg: #2e1411;
+  --color-danger-strong: #ffb4a8;
+  --color-info: #9aa6ff;
+  --color-info-bg: #161b3a;
+  --color-focus-offset: #141311;
 }
 
 @layer base {
